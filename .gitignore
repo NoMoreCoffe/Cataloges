@@ -1,0 +1,7 @@
+.vs/
+*.sln
+*.vcxproj
+*.user
+*.filters
+x64/
+build/
